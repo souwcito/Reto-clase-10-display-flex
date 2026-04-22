@@ -1,0 +1,124 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(circle, #ff4d00, #000000);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+a{
+    text-decoration: none;
+}
+
+
+.container{
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+header{
+    color: white;
+    padding: 20px 0;
+    margin-bottom: 20px;
+    background-color: black;
+}
+
+
+.logo a{
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: orangered;
+}
+
+
+.nav-link{
+    display: flex;
+    gap: 20px;
+}
+
+.nav-link a{
+    color: white;
+    font-weight: bold;
+}
+
+
+
+.nav1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+
+.nav2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.nav2 .nav-link{
+    justify-content: center;
+}
+
+
+
+.nav3{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+
+    
+    background: linear-gradient(90deg, #000000, #1a1a1a, #000000);
+    padding: 15px 0;
+}
+
+
+.nav3 .nav-link{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+
+.social{
+    display: flex;
+    gap: 15px;
+}
+
+.social a{
+    color: white;
+    font-weight: bold;
+    font-size: 0.9rem;
+    padding: 6px 10px;
+    border: 1px solid orangered;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+
+.social a:hover{
+    background-color: orangered;
+    color: black;
+}
+
+
+.nav3::after{
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(to right, transparent, orangered, transparent);
+}
